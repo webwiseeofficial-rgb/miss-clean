@@ -101,3 +101,12 @@ a[href^="tel"],a[href^="mailto"]{direction:ltr;unicode-bidi:isolate}
 @media(max-width:820px){.dhero,.dform,.fields{grid-template-columns:1fr}.dhero{gap:28px;padding-bottom:100px}.dform{margin:-60px 16px 48px}.fields{padding:24px}.fields button{justify-self:stretch}}
 
 nav .btn[aria-current]{color:var(--navy);outline:2px solid var(--cream);outline-offset:2px}
+header nav .btn{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 22px;white-space:nowrap;background:linear-gradient(135deg,#f0cd97,#d9a466);box-shadow:0 6px 18px #dcae7340;transition:transform .2s,box-shadow .2s}
+header nav .btn::after{content:"→";width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#f0cd97;font-size:1.1rem;transition:transform .2s}
+header nav .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #dcae7366}
+header nav .btn:hover::after{transform:translateX(3px)}
+[dir=rtl] header nav .btn{padding:6px 22px 6px 6px}
+[dir=rtl] header nav .btn::after{content:"←"}
+[dir=rtl] header nav .btn:hover::after{transform:translateX(-3px)}
+@media(max-width:1080px){header nav .btn{justify-content:space-between;align-self:stretch;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){header nav .btn,header nav .btn::after{transition:none}}
