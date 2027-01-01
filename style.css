@@ -49,3 +49,12 @@ section{padding-block:44px}.split,.grid,.box{grid-template-columns:1fr}
 .clay{overflow:hidden}
 @media(max-width:820px){.side{display:none}.duo{gap:12px}}
 header>a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 1.1rem/1 Fraunces,serif}
+footer{display:block;padding:56px max(5vw,calc(50% - 560px)) 24px;border-top:4px solid var(--sand)}
+.cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:36px}
+.cols>div,footer nav{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+footer nav,.open footer nav{display:flex;position:static;padding:0;background:none}
+footer img{height:90px}footer h4{color:var(--sand);font:600 1.1rem Fraunces,serif;margin-bottom:6px}
+footer a{text-decoration:none;overflow-wrap:anywhere}footer a:hover{color:var(--sand)}footer .btn,footer .btn:hover{color:var(--navy);margin-top:8px}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #ffffff26;margin-top:40px;padding-top:20px;font-size:.85rem;opacity:.8}
+.end{display:none}.clay{padding-bottom:64px}
+@media(max-width:820px){.cols{grid-template-columns:1fr 1fr}.cols>div:first-child,.cols>div:last-child{grid-column:1/-1}}
